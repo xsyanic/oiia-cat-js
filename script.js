@@ -36,10 +36,10 @@
   deathSfx.volume = 1.0;
   document.body.appendChild(deathSfx);
 
-  let velocityX = 10;
-  let velocityY = 8;
+  let velocityX = 14;
+  let velocityY = 15;
   let running = false;
-  let spawned = true;
+  let spawned = false;
   let animationFrameId = null;
   let despawning = false;
 
