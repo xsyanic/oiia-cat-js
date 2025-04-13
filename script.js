@@ -28,7 +28,6 @@
   const summonSfx = document.createElement('audio');
   summonSfx.src = ASSETS.summonSfx;
   summonSfx.volume = 1.0;
-  summonSfx.play().catch(() => {});
   document.body.appendChild(summonSfx);
 
   const deathSfx = document.createElement('audio');
@@ -39,7 +38,7 @@
   let velocityX = 14;
   let velocityY = 15;
   let running = false;
-  let spawned = false;
+  let spawned = false; 
   let animationFrameId = null;
   let despawning = false;
 
@@ -51,6 +50,7 @@
   catImg.style.height = '100px';
   catImg.style.cursor = 'pointer';
   catImg.style.pointerEvents = 'auto';
+  catImg.style.display = 'none'; 
   document.body.appendChild(catImg);
 
   const catVideo = document.createElement('video');
@@ -62,7 +62,7 @@
   catVideo.style.zIndex = '999999';
   catVideo.style.width = '100px';
   catVideo.style.height = '100px';
-  catVideo.style.display = 'none';
+  catVideo.style.display = 'none'; // Already hidden
   catVideo.style.pointerEvents = 'auto';
   catVideo.style.cursor = 'pointer';
   document.body.appendChild(catVideo);
@@ -208,7 +208,7 @@
   window.oiiaCatElement.deathSfx = deathSfx;
 
   const icon = document.createElement('img');
-  icon.src = ASSETS.iconSrc;
+  icon.src = ASSETS.iconSpawnedSrc; 
   icon.style.position = 'fixed';
   icon.style.bottom = '10px';
   icon.style.right = '10px';
