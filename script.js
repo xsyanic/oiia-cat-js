@@ -62,7 +62,7 @@
   catVideo.style.zIndex = '999999';
   catVideo.style.width = '100px';
   catVideo.style.height = '100px';
-  catVideo.style.display = 'none'; // Already hidden
+  catVideo.style.display = 'none'; 
   catVideo.style.pointerEvents = 'auto';
   catVideo.style.cursor = 'pointer';
   document.body.appendChild(catVideo);
